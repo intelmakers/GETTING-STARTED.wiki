@@ -1,6 +1,6 @@
 Welcome to the GETTING-STARTED wiki!
 
-- [Getting Started: Yocto. Package management (update/install)](http://pagealh.com/2015/08/08/getting-started-yocto-package-management-updateinstall/)
+- [Getting started with Yocto package management (update/install)](http://pagealh.com/2015/08/08/getting-started-yocto-package-management-updateinstall/)
 - [Getting started with Dynamic DNS (DDNS)](http://pagealh.com/2015/08/08/getting-started-dynamic-dns-ddns/)
 
 Galilleo:
