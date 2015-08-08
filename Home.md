@@ -11,3 +11,4 @@ Galilleo:
 
 Edisson:
 - [Intel: Getting started with Edisson](https://software.intel.com/en-us/iot/hardware/edison)
+- Baby-steps with Edison: [Simple HHTP server with IoT XDK](http://pagealh.com/2015/08/08/intel-edison-simple-hhtp-server-with-iot-xdk/) 
