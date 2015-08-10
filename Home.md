@@ -10,6 +10,6 @@ Galilleo:
 - [Getting started with Galilleo Wi-Fi](http://pagealh.com/2015/08/01/getting-started-wifi-at-galilleo/) 
 
 Edisson:
-- [Intel: Getting started with Edisson](https://software.intel.com/en-us/iot/hardware/edison)
+- Getting started with Intel Edisson board. [The very first steps.](http://pagealh.com/2015/08/10/intel-edison-the-very-first-steps/) according to [these official instructions](https://software.intel.com/en-us/iot/hardware/edison)
 - Baby-steps with Edison: [Simple HHTP server with IoT XDK](http://pagealh.com/2015/08/08/intel-edison-simple-hhtp-server-with-iot-xdk/) 
 - [Getting started with Edison USB-host](http://pagealh.com/2015/08/09/getting-started-intel-edison-usb-host/) 
