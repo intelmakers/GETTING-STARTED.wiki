@@ -1,4 +1,5 @@
 By: Kiveisha, Yevgeniy
+
 There are three options to install IoTivity stack on Edison. Below instructions for these options.
 
 1.	Download the image for Edison with meta-oic layer inside and flash it to Edison. This will delete all your previous work on the Edison.
