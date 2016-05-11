@@ -1,0 +1,9 @@
+SCP, or secure copy, is probably the simplest method to move files to the Edison. If you are on Linux or OS X, it's as simple as opening a command prompt and typing
+
+scp <file spec> <user@ip_address:destination-path>
+
+For example if you are in your home directory and you want to copy all .py files to root's home directory on your Edison at 192.168.0.5, then just type:
+
+root@host ~ $ scp *.py root@192.168.0.5:/home/root
+
+You will be prompted for password on the Edison.
