@@ -4,13 +4,13 @@ Windows:
 - Eject the flash storage from you desktop and then unplug the USB cable that is connected to the flash storage connector. If you are connecting with a USB terminal, then obviously you need to keep the other USB cable plugged in.
 - From your Edison console, mount the flash partition in some folder (for example 'flash')
 
-root@edison:~#mkdir flash
-root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash
+``root@edison:~#mkdir flash``
+``root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash``
 
 - Copy the files from the mounted directory to their final destination.
-root@edison:~#cp -rf ./flash ~
+``root@edison:~#cp -rf ./flash ~``
 
 - Unmount the flash partition and remove temporary folder
 
-root@edison:~#umount flash
-root@edison:~#rm flash -rf
+``root@edison:~#umount flash``
+``root@edison:~#rm flash -rf``
