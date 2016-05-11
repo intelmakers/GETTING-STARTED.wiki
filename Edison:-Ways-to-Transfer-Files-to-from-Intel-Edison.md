@@ -1,3 +1,5 @@
+- [Mounting the host visible flash partition](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive)
+
 Getting your code onto the Intel Edison
 All of the integrated environments of the Intel Edison will copy your executable from your development PC to the Intel Edison. If you want to develop outside of these environments, however, you will have to copy the code over yourself. Here are several solutions that don't involve creating a custom flash image.
 
@@ -45,7 +47,6 @@ That's it! The Edison files are now available in my home directory under fsroot.
 
 SSHFS is available for windows, although, the package as a very low version number and is currently on hiatus, so, I really can't report on how stable it is. However, I can report that it does work. There isn't a command line option, you have a gui which allows you to assign a drive letter to the remote system. Other than that, the operation is identical. When you install the package it will ask you to install several DLLs including one that is named Dokan. Don't be alarmed, Dokan is an open source package that provides similar user space file system functionality as FUSE, which is what the OS X and Linux packages are based on.
 
-Mounting the host visible flash partition: https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive
 
 This seems that is should be a reasonable idea. Drag your files from your desktop over to the USB mounted flash drive on the Edison, then move over to the Edison, mount the partition, and copy them where they need to go.
 
