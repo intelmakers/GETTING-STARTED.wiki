@@ -9,7 +9,7 @@ Galilleo:
 - Baby-steps with Galilleo: [LAN TCP communication with RaspberryPi using Python](http://pagealh.com/2015/07/31/galilleo-lan-tcp-communication-with-raspberrypi-using-python/) 
 - [Getting started with Galilleo Wi-Fi](http://pagealh.com/2015/08/01/getting-started-wifi-at-galilleo/) 
 
-Edisson:
+Edison:
 - Getting started with Intel Edisson board. [The very first steps.](http://pagealh.com/2015/08/10/intel-edison-the-very-first-steps/) according to [these official instructions](https://software.intel.com/en-us/iot/hardware/edison)
 - [Edison: Ways to Transfer Files to/from Edison](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files)
 - Baby-steps with Edison: [Simple HHTP server with IoT XDK](http://pagealh.com/2015/08/08/intel-edison-simple-hhtp-server-with-iot-xdk/) 
