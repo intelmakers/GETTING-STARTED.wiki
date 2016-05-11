@@ -9,9 +9,9 @@ Unmount the flash partition.
 Here are the commands for creating the directory and mounting the partition.
 
     `root@edison:~#mkdir flash`
-    `root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash`
+    `root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash
 
 Once you've moved the files then unmount the partition so that you don't run into problems when you reconnect your host machine.
 
-    `root@edison:~#umount flash`
+root@edison:~#umount flash
 It isn't necessary to delete the directory, but you might want to if you know that you won't use it again. you won't use it again.
