@@ -1,0 +1,14 @@
+Based on this post: https://gist.github.com/darylposnett/3e5d601584aa581722b5
+
+Windows:
+- Connect Edison's OTG uUSB port to your PC with uUSB-USB cable. You should see drive D: appearing at your File Explorer 
+- Copy the files from your host machine to the flash drive on Edison. 
+- In File Explorer perform 'Eject' for Edison's flash drive 'D:'. Then unplug the cable Edison's you connected earlier. 
+- If not already done:
+   * connect Edison's 'Console' uUSB port to your PC with uUSB-USB cable
+   * Open terminal console with Edison using Putty via COM-port/SSH
+- From your Edison console, mount Edison flash partition in some folder (for example 'flash')
+    `root@edison:~#mkdir flash`
+    `root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash`
+- Copy the files from the mounted directory to their final destination
+    `root@edison:~#cp -rf ./flash`
