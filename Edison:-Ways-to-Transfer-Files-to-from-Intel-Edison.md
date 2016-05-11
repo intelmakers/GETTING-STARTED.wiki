@@ -10,7 +10,7 @@ Wifi-based:
 
 - [Linux/OsX. SCP](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-file-transfer-with-SCP)
 - [Windows. SCP+cygwin] On windows you can use the exact same syntax as at Linux if you have cygwin installed
-- [Windows. WinSCP] WinSCP allows file tranfer using graphical drag-and-drop interface.
+- [Windows. WinSCP] [WinSCP](https://winscp.net/eng/docs/guide_install) allows file transfer using graphical drag-and-drop interface.
 
 
 
