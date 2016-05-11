@@ -11,8 +11,3 @@ root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash
 
 - Copy the files from the mounted directory to their final destination.
 root@edison:~#cp -rf ./flash ~
-
-- Unmount the flash partition and remove temporary folder
-
-root@edison:~#umount flash
-root@edison:~#rm flash -rf
