@@ -3,24 +3,13 @@ All of the integrated environments of the Intel Edison will copy your executable
 Prerequisite: based on access the Edison console through USB
 
 Wired:
-- [Using Windows FileExplorer and mounting of flash partition at Edison](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive)
+- Windows. [Using Windows FileExplorer and mounting of flash partition at Edison](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive)
 
 
 Wifi-based:
 
-SCP
+- Linux/Os-X: SCP
 
-SCP, or secure copy, is probably the simplest method to move files to the Edison. If you are on Linux or OS X, it's as simple as opening a command prompt and typing
-
-scp <file spec> <user@ip_address:destination-path>
-
-For example if I'm in my home directory and I want to copy all .js files to root's home directory on my Edison at 192.168.0.5, then I would type:
-
-daryl@host ~ $ scp *.js root@192.168.0.5:/home/root
-
-You will be prompted for root's, or whatever user you are using, password on the Edison.
-
-On windows you can use the exact same syntax if you have cygwin installed, which is highly recommended for this kind of work. Or, if you prefer a more graphical interface that will allow you to drag and drop files then there are other clients such was WinSCP.
 
 SSHFS
 
