@@ -1,12 +1,13 @@
 All of the integrated environments of the Intel Edison will copy your executable from your development PC to the Intel Edison. If you want to develop outside of these environments, however, you will have to copy the code over yourself. Here are several solutions that don't involve creating a custom flash image.
 
-Prerequisite: based on access the Edison console through USB
+#Prerequisite:
+Given an access the Edison console through USB
 
-Wired:
+##Wired:
 - Windows. [Using Windows FileExplorer and mounting of flash partition at Edison](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive)
 
 
-Wifi-based:
+##Wifi-based:
 
 - [Linux/OsX. SCP](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-file-transfer-with-SCP)
 - [Windows. SCP+cygwin] On windows you can use the exact same syntax as at Linux if you have cygwin installed
@@ -14,11 +15,16 @@ Wifi-based:
 
 
 
-SSHFS
+
+
+The below is To Be Edited
+##SSHFS
 
 For me, the best option is SSHFS. SSHFS mounts the remote directory structure in a local user space file system. SSHFS allows you to view the remote file system using your local tools. For example, you can simple use cp and mv to copy and move files around in the local directory and SSHFS will mirror those moves remotely for you using SCP transparently.
 
-Again, you only need ssh access on the remote system. Only the host/desktop system needs to have sshfs installed.
+You only need ssh access on the remote system: host/desktop system needs to have sshfs installed.
+how to install sshfs: http://crazytoon.com/2008/10/07/sshfs-how-do-you-install-sshfs-and-fuse-centoslinuxredhat/
+https://communities.intel.com/thread/56327?start=0&tstart=0
 
 Most linux systems have this as part of their package management so to install it's a simple matter of calling the package manager such as apt-get or yum and installing the package.
 
@@ -39,30 +45,8 @@ That's it! The Edison files are now available in my home directory under fsroot.
 SSHFS is available for windows, although, the package as a very low version number and is currently on hiatus, so, I really can't report on how stable it is. However, I can report that it does work. There isn't a command line option, you have a gui which allows you to assign a drive letter to the remote system. Other than that, the operation is identical. When you install the package it will ask you to install several DLLs including one that is named Dokan. Don't be alarmed, Dokan is an open source package that provides similar user space file system functionality as FUSE, which is what the OS X and Linux packages are based on.
 
 
-This seems that is should be a reasonable idea. Drag your files from your desktop over to the USB mounted flash drive on the Edison, then move over to the Edison, mount the partition, and copy them where they need to go.
 
-So first, you can do it, second, it's a bit of a pain and there are better methods. The caveat is that the partition cannot be mounted both by your host computer and by the Edison, so you have to eject the drive from your desktop before you try to mount it on the Edison.
-
-Over on the Intel forums, David J. Hunt describes a method which has you run multiple commands in order to mount and unmount the partition. This method did not work for me and resulted in the Edison rebooting. I've referenced it here for completeness, use at your own risk. In that same thread, however, mhahn states that a mount offset of 8192 should also work. His method worked for me, so here it is with a bit more detail:
-
-Step by step:
-
-Copy the files on your host machine to the flash drive on the edison. I put them in a subdirectory to keep things neat but that's not strictly necessary.
-Eject the flash storage from you desktop and then unplug the USB cable that is connected to the flash storage connector. If you are connecting with a USB terminal, then obviously you need to keep the other USB cable plugged in.
-From your Edison console, you are going to mount the flash partition in some folder, the location doesn't matter, I created a folder called flash in the home directory.
-Mount the flash partition mmcblk0p9 under the directory that you just created
-Copy the files from the mounted directory to their final destination.
-Unmount the flash partition.
-Here are the commands for creating the directory and mounting the partition.
-
-root@edison:~#mkdir flash
-root@edison:~#mount -o offset=8192 /dev/mmcblk0p9 flash
-Once you've moved the files then unmount the partition so that you don't run into problems when you reconnect your host machine.
-
-root@edison:~#umount flash
-It isn't necessary to delete the directory, but you might want to if you know that you won't use it again.
-
-Using another USB memory stick
+##Using another USB memory stick
 
 If you have the arduino board then you can simply mount a USB thumb drive in the rightmost USB port on the Edison. Copy your files to the USB drive on your host machine and then eject as above. Now, with the small switch pointing to the standard USB port, plug in your thumb drive and execute the following commands. Note: I'm using the same flash directory as above.
 
