@@ -18,3 +18,4 @@ Edison:
 - [Intel Edisson. Investigating IoTivity](http://pagealh.com/2015/08/15/intel-edison-investigating-iotivity/)
 - [Options for installing IoTivity SW stack on Edison](https://github.com/intelmakers/GETTING-STARTED/wiki/Options-for-installing-IoTivity-stack-on-Edison)
 - [Mapping Table of Edison GPIO pins to MRAA library pin numbers](http://iotdk.intel.com/docs/master/mraa/edison.html)
+- [Edison and PWM pins: limitations](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison-and-PWM-pins:-limitations)
